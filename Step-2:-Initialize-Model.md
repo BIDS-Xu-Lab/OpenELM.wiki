@@ -1,3 +1,5 @@
+# Instruction
+
 Initialize embedding language models from base causal language models.
 
 ```bash
