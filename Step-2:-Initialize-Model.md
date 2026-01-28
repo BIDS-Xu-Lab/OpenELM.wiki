@@ -17,7 +17,9 @@ python initialize_model.py \
 - `--dim_adapter_hidden`: Dimension of the adapter hidden layer (e.g., 2048)
 - `--output_dir`: Directory to save the initialized model
 
-💡 **Memory Warning**: Model initialization requires significant **System RAM (CPU memory)**. To avoid Out-of-Memory (OOM) errors on your host machine, consider using accelerate to estimate the required memory:
+# Memory Usage 
+
+💡 Model initialization requires significant **System RAM (CPU memory)**. To avoid Out-of-Memory (OOM) errors on your host machine, consider using accelerate to estimate the required memory:
 ```bash
 accelerate estimate-memory base_model
 ```
